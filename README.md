@@ -2,15 +2,16 @@
 
 A production-grade abstractive summarization system using BART transformer model with FastAPI backend and Streamlit frontend.
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/Prashant-ambati/stunning-octo-barnacle)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🚀 Live Demo
 
-- **GitHub Repository**: [https://github.com/Prashant-ambati/stunning-octo-barnacle](https://github.com/Prashant-ambati/stunning-octo-barnacle)
-- **API**: Deploy to Railway/Render (instructions below)
-- **Frontend**: Deploy to Streamlit Cloud (instructions below)
-- **API Docs**: Available at `/docs` endpoint after deployment
+- **🎨 Frontend**: [https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)
+- **📂 GitHub Repository**: [https://github.com/Prashant-ambati/stunning-octo-barnacle](https://github.com/Prashant-ambati/stunning-octo-barnacle)
+- **🚀 API**: Deploy to Railway/Render (instructions below)
+- **📖 API Docs**: Available at `/docs` endpoint after API deployment
 
 ## ✨ Features
 
@@ -31,7 +32,10 @@ A production-grade abstractive summarization system using BART transformer model
 
 ## 🏃‍♂️ Quick Start
 
-### Option 1: Simple Setup (Recommended for testing)
+### 🌐 Try the Live Demo
+**👉 [Open Live App](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)** - No installation required!
+
+### Option 1: Local Setup (For development)
 
 ```bash
 # Clone the repository
@@ -121,13 +125,16 @@ curl -X POST "http://localhost:8002/summarize" \
 
 ## 🌐 Deployment Options
 
-### 1. Streamlit Cloud (Frontend)
-[![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+### 1. Streamlit Cloud (Frontend) ✅ DEPLOYED
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)
 
+**Status**: ✅ **LIVE** at [stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)
+
+To deploy your own:
 1. Fork this repository
 2. Connect to Streamlit Cloud
 3. Deploy `streamlit_app.py`
-4. Update `API_URL` in the app
+4. Update `API_URL` environment variable
 
 ### 2. Render (Full Stack)
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com)
