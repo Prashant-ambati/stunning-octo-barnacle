@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: semantic-summarizer-api
+    env: python
+    buildCommand: pip install -r requirements_api.txt
+    startCommand: python app_simple.py
+    envVars:
+      - key: PORT
+        value: 8002
+    healthCheckPath: /health
+    
+  - type: web
+    name: semantic-summarizer-frontend
+    env: python
+    buildCommand: pip install -r requirements_streamlit.txt
+    startCommand: streamlit run streamlit_app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: API_URL
+        fromService:
+          type: web
+          name: semantic-summarizer-api
+          property: host
