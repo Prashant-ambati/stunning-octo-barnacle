@@ -230,7 +230,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 📧 Email: your-email@example.com
+- 📧 Email: prashantambati12@gmail.com
 - 🐛 Issues: [GitHub Issues](https://github.com/Prashant-ambati/stunning-octo-barnacle/issues)
 - 💬 Discussions: [GitHub Discussions](https://github.com/Prashant-ambati/stunning-octo-barnacle/discussions)
 
