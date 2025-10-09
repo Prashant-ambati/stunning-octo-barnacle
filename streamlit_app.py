@@ -13,7 +13,7 @@ import pandas as pd
 
 # Configuration
 import os
-API_URL = os.getenv("API_URL", "http://localhost:8002")  # Use environment variable or default
+API_URL = os.getenv("API_URL", "http://localhost:8002")  # Will be updated after Railway deployment
 
 # Page configuration
 st.set_page_config(
