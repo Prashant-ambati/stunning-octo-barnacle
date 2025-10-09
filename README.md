@@ -2,14 +2,15 @@
 
 A production-grade abstractive summarization system using BART transformer model with FastAPI backend and Streamlit frontend.
 
-[![Deploy](https://github.com/Prashant-ambati/stunning-octo-barnacle/actions/workflows/deploy.yml/badge.svg)](https://github.com/Prashant-ambati/stunning-octo-barnacle/actions/workflows/deploy.yml)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-blue?logo=github)](https://github.com/Prashant-ambati/stunning-octo-barnacle)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🚀 Live Demo
 
-- **API**: [https://your-api-url.com](https://your-api-url.com)
-- **Frontend**: [https://your-streamlit-app.com](https://your-streamlit-app.com)
-- **API Docs**: [https://your-api-url.com/docs](https://your-api-url.com/docs)
+- **GitHub Repository**: [https://github.com/Prashant-ambati/stunning-octo-barnacle](https://github.com/Prashant-ambati/stunning-octo-barnacle)
+- **API**: Deploy to Railway/Render (instructions below)
+- **Frontend**: Deploy to Streamlit Cloud (instructions below)
+- **API Docs**: Available at `/docs` endpoint after deployment
 
 ## ✨ Features
 

@@ -80,4 +80,9 @@ dmypy.json
 # Temporary files
 *.tmp
 *.temp
-.cache/
+.cache/# GitHu
+b Actions (will be added later)
+.github/workflows/
+
+# Process IDs
+*.pid
