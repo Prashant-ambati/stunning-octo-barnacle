@@ -1,5 +1,13 @@
 # 📄 Semantic Document Summarizer
 
+**[Try the interactive demo](https://prashant-ambati.github.io/stunning-octo-barnacle/)** · [Demo source](docs/demo.js) · No sign-in required
+
+Paste a paragraph to rank sentences by similarity and extract the most connected ideas.
+
+Local extractive TextRank baseline with a cosine similarity graph and damping of 0.85. The original transformer service generates abstractive summaries.
+
+Run locally with `python3 -m http.server 8000 --directory docs` and open http://localhost:8000.
+
 A production-grade abstractive summarization system using BART transformer model with FastAPI backend and Streamlit frontend.
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://stunning-octo-barnacle-hefbzzdatffcfef5uulaju.streamlit.app/)
