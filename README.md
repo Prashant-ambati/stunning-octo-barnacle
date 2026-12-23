@@ -1,6 +1,6 @@
 # 📄 Semantic Document Summarizer
 
-**[Try the interactive demo](https://prashant-ambati.github.io/stunning-octo-barnacle/)** · [Demo source](docs/demo.js) · No sign-in required
+[Showcase](https://prashant-ambati.github.io/Prashant-ambati/showcases/sentence-ranker/) · **[Open live app](https://prashant-ambati.github.io/stunning-octo-barnacle/)** · [App source](docs/demo.js) · No sign-in required
 
 Paste a paragraph to rank sentences by similarity and extract the most connected ideas.
 
@@ -252,3 +252,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ---
 
 ⭐ **Star this repository if you found it helpful!**
+## Browser workspace
+
+Use the run library to save up to 12 reports in this browser and compare them side by side. Export a current run as CSV or JSON, or import a JSON report from this app. Reports include entered text and results. Review them before sharing. Uploaded image pixels are excluded.
